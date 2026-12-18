@@ -1,0 +1,20 @@
+=== python3 -I -B verify_pc2473.py ===
+PASS symbolic conservation, disk slack, Cauchy identity and sign control
+PASS 729 charge tables, 216 separating
+PASS 7734 exact Bell bounds, 3000 disk channel checks and off-disk control
+PASS 250 spatial product mixtures and pair score 2
+PASS coherent 63/25, readout 36/25, degenerate 14/5, tilted 6408/3125
+PASS noisy classical charge preserves the total law and reaches 63/25
+PASS three-contact parity example, XX mismatches 0/64 vs 32/64
+
+=== sh check_lean.sh ===
+'PC2473.readout_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2473.spatial_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2473.unique_charge' does not depend on any axioms
+'PC2473.orientation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2473.disk_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2473.small_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2473.amgm_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2473.temporal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2473.degenerate_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+
